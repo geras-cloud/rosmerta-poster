@@ -29,7 +29,12 @@ def main():
             sys.exit("The clipboard does not hold a Meta key. Copy the key from the Explorer first.")
         with open(TMP, "w") as f:
             f.write(k)
-        print("Short key remembered. Now copy the app secret and run: python make_token.py finish")
+        names = [p["name"] for p in get("me/accounts", fields="name", access_token=k)["data"]]
+        print("Short key remembered. Pages in this key: " + (", ".join(names) or "none"))
+        if any(n.startswith("Rosmerta") for n in names):
+            print("GOOD: Rosmerta is in the key.")
+        else:
+            print("NOT YET: Rosmerta is missing from the key.")
     elif step == "finish":
         secret = clip()
         if len(secret) < 20 or secret.startswith("EAA"):

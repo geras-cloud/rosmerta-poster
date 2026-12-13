@@ -1,0 +1,47 @@
+name: post
+on:
+  schedule:
+    # GitHub's timer is best effort and sometimes skips a whole window (it did on 1 Dec 2026).
+    # So check every 30 minutes from 08:00 to 22:30 UTC: the first check after 10:00 UK posts, later checks catch a skipped one.
+    - cron: "*/30 8-22 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Safe test: Facebook draft only"
+        type: boolean
+        default: true
+      only:
+        description: "Catch-up: post only this id (for example 2026-12-01), even if very late"
+        type: string
+        default: ""
+concurrency:
+  group: post
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Post anything due
+        env:
+          ROSMERTA_PAGE_TOKEN: ${{ secrets.ROSMERTA_PAGE_TOKEN }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
+            python post.py --dry-run
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -n "${{ inputs.only }}" ]; then
+            python post.py --only "${{ inputs.only }}" --force-late
+          else
+            python post.py
+          fi
+      - name: Save what was posted
+        if: always()
+        run: |
+          git config user.name "rosmerta-poster"
+          git config user.email "noreply@users.noreply.github.com"
+          git add state.json || true
+          git diff --cached --quiet || (git commit -m "Record posts" && git push)

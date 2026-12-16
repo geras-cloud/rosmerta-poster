@@ -1,4 +1,4 @@
-"""Rosmerta daily poster: posts the due reels from schedule.json to the Rosmerta Facebook page (reel and story).
+"""Rosmerta daily poster: posts the due reels from schedule.json to the Rosmerta Facebook page (reel and story) and Instagram (reel).
 
 Runs on a GitHub timer (see .github/workflows/post.yml). No packages needed.
   python post.py            posts anything due and not yet posted
@@ -8,6 +8,7 @@ Secrets come from the environment (ROSMERTA_PAGE_TOKEN); they are never printed.
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -20,6 +21,7 @@ UK = ZoneInfo("Europe/London")
 HERE = os.path.dirname(os.path.abspath(__file__))
 with open(os.path.join(HERE, "page_id.txt")) as _f:      # written by make_token.py
     PAGE_ID = _f.read().strip()
+IG_FROM = "2026-12-17"            # earlier reels were put on Instagram by hand
 STORY_FROM = "2026-12-13"         # each reel is also shared as a Story
 MAX_LATE = timedelta(hours=14)      # later than this (about midnight UK for a 10:00 post) we do not post, we flag it instead
 
@@ -56,6 +58,34 @@ def post_facebook(item, dry):
         "description": item["caption"], "access_token": tok()})
     print(f"  facebook: {'draft saved' if dry else 'published'} video_id={video_id} {fin.get('success')}")
     return video_id
+
+
+def post_instagram(item, dry):
+    page = call(f"{GRAPH}/{PAGE_ID}?" + urllib.parse.urlencode({"fields": "instagram_business_account", "access_token": tok()}))
+    ig_id = (page.get("instagram_business_account") or {}).get("id")
+    if not ig_id:
+        raise RuntimeError("no Instagram account visible with this key (the key needs instagram_basic)")
+    for attempt in (1, 2, 3):
+        cid = call(f"{GRAPH}/{ig_id}/media", {"media_type": "REELS", "video_url": BASE_URL + item["video"],
+                                              "caption": item["caption"], "access_token": tok()})["id"]
+        status = ""
+        for _ in range(30):
+            status = call(f"{GRAPH}/{cid}?" + urllib.parse.urlencode({"fields": "status_code,status", "access_token": tok()}))
+            if status.get("status_code") in ("FINISHED", "ERROR"):
+                break
+            time.sleep(10)
+        if status.get("status_code") == "FINISHED":
+            break
+        print(f"  instagram attempt {attempt}: not ready: {status}")
+        if attempt == 3:
+            raise RuntimeError(f"Instagram processing failed: {status}")
+        time.sleep(30)
+    if dry:
+        print(f"  instagram: checked OK, not published (container {cid})")
+        return cid
+    p = call(f"{GRAPH}/{ig_id}/media_publish", {"creation_id": cid, "access_token": tok()})
+    print(f"  instagram: published media_id={p.get('id')}")
+    return p.get("id")
 
 
 def story_facebook(item):
@@ -98,6 +128,8 @@ def main():
             continue
         print(f"{item['id']} ({item['date']} {item['time']} UK){' [dry run]' if dry else ''}")
         jobs = [("fb", lambda it: post_facebook(it, dry))]
+        if dry or item["date"] >= IG_FROM:
+            jobs += [("ig", lambda it: post_instagram(it, dry))]
         if not dry and item["date"] >= STORY_FROM and now - due <= MAX_LATE:
             jobs += [("fb_story", story_facebook)]   # Stories only on the day, never for old posts
         for name, fn in jobs:

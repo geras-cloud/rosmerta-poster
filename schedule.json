@@ -77,13 +77,6 @@
   "caption": "Last day of our Christmas offer. Confirm today and your website is a third off. After today it is back to the normal price. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
  },
  {
-  "id": "2026-12-24",
-  "date": "2026-12-24",
-  "time": "09:00",
-  "video": "videos/rx-x1224.mp4",
-  "caption": "Thank you to everyone who got in touch this year. Our offer has now ended and we are back in January. Happy Christmas from Rosmerta. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
- },
- {
   "id": "2026-12-25",
   "date": "2026-12-25",
   "time": "09:00",
@@ -215,5 +208,12 @@
   "time": "09:00",
   "video": "videos/rx-x0112.mp4",
   "caption": "Not sure what to fix first? Send us your website address and we reply with three quick things, free, with no obligation. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "offer-8jan",
+  "date": "2026-12-23",
+  "time": "20:00",
+  "image": "images/offer-8jan.jpg",
+  "caption": "Our Christmas offer is extended: a third off a new website if you confirm by Friday 8 January 2027. One page £400 (was £600), five pages £733 (was £1,100). Monthly prices stay the same. rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
  }
 ]

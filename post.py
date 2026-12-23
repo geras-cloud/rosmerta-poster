@@ -46,6 +46,11 @@ def call(url, data=None, headers=None, method=None):
 
 
 def post_facebook(item, dry):
+    if item.get("image"):                        # still picture instead of a reel
+        r = call(f"{GRAPH}/{PAGE_ID}/photos", {"url": BASE_URL + item["image"], "caption": item["caption"],
+                                               "published": "false" if dry else "true", "access_token": tok()})
+        print(f"  facebook: photo {'saved unpublished' if dry else 'published'} id={r.get('id')}")
+        return r["id"]
     video_url = BASE_URL + item["video"]
     start = call(f"{GRAPH}/{PAGE_ID}/video_reels", {"upload_phase": "start", "access_token": tok()})
     video_id, upload_url = start["video_id"], start["upload_url"]
@@ -66,8 +71,9 @@ def post_instagram(item, dry):
     if not ig_id:
         raise RuntimeError("no Instagram account visible with this key (the key needs instagram_basic)")
     for attempt in (1, 2, 3):
-        cid = call(f"{GRAPH}/{ig_id}/media", {"media_type": "REELS", "video_url": BASE_URL + item["video"],
-                                              "caption": item["caption"], "access_token": tok()})["id"]
+        media = ({"image_url": BASE_URL + item["image"]} if item.get("image")
+                 else {"media_type": "REELS", "video_url": BASE_URL + item["video"]})
+        cid = call(f"{GRAPH}/{ig_id}/media", dict(media, caption=item["caption"], access_token=tok()))["id"]
         status = ""
         for _ in range(30):
             status = call(f"{GRAPH}/{cid}?" + urllib.parse.urlencode({"fields": "status_code,status", "access_token": tok()}))
@@ -130,7 +136,7 @@ def main():
         jobs = [("fb", lambda it: post_facebook(it, dry))]
         if dry or item["date"] >= IG_FROM:
             jobs += [("ig", lambda it: post_instagram(it, dry))]
-        if not dry and item["date"] >= STORY_FROM and now - due <= MAX_LATE:
+        if not dry and item.get("video") and item["date"] >= STORY_FROM and now - due <= MAX_LATE:
             jobs += [("fb_story", story_facebook)]   # Stories only on the day, never for old posts
         for name, fn in jobs:
             if done.get(name):

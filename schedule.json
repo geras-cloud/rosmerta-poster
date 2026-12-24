@@ -1,226 +1,555 @@
 [
-  {
-    "id": "2026-12-13",
-    "date": "2026-12-13",
-    "time": "10:00",
-    "video": "videos/rx-x1211.mp4",
-    "caption": "Free check: send us your website address and we will tell you three quick things to fix, in plain English. No obligation. Message us. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2026-12-14",
-    "date": "2026-12-14",
-    "time": "10:00",
-    "video": "videos/rx-x1214.mp4",
-    "caption": "Before the Christmas rush, put your last order dates and your emergency call-out price on your website. Customers want to know before they ring. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2026-12-15",
-    "date": "2026-12-15",
-    "time": "10:00",
-    "video": "videos/rx-x1215.mp4",
-    "caption": "One page £600, now £400. Five pages £1,100, now £733. Confirm by 23 December. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2026-12-16",
-    "date": "2026-12-16",
-    "time": "09:00",
-    "video": "videos/rx-x1216.mp4",
-    "caption": "How we work: you tell us what you do, we send a fixed price in writing, you approve, we build it, and you own the site. No long contracts. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2026-12-17",
-    "date": "2026-12-17",
-    "time": "09:00",
-    "video": "videos/rx-x1217.mp4",
-    "caption": "Search your own trade and town on your phone. Can you find your site, your number and your prices in ten seconds? If not, your customers cannot either. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2026-12-18",
-    "date": "2026-12-18",
-    "time": "09:00",
-    "video": "videos/rx-x1218.mp4",
-    "caption": "Five days left on our Christmas offer: a third off a new website if you confirm by 23 December. Message us to get a fixed price. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2026-12-19",
-    "date": "2026-12-19",
-    "time": "09:00",
-    "video": "videos/rx-x1219.mp4",
-    "caption": "Weekend tip: your own job photos beat stock pictures. Add the town, so people nearby know you work there. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2026-12-20",
-    "date": "2026-12-20",
-    "time": "09:00",
-    "video": "videos/rx-x1220.mp4",
-    "caption": "Thinking about a new website? Send us what you do and we reply with a fixed price in writing. A third off if you confirm by Wednesday 23 December. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2026-12-21",
-    "date": "2026-12-21",
-    "time": "09:00",
-    "video": "videos/rx-x1221.mp4",
-    "caption": "Ask every happy customer for a Google review right after the job, with a link they can tap. Never buy reviews and never write your own. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2026-12-22",
-    "date": "2026-12-22",
-    "time": "09:00",
-    "video": "videos/rx-x1222.mp4",
-    "caption": "Two days left: a third off a new website until Wednesday 23 December. One page £400, five pages £733. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2026-12-23",
-    "date": "2026-12-23",
-    "time": "09:00",
-    "video": "videos/rx-x1223.mp4",
-    "caption": "Last day of our Christmas offer. Confirm today and your website is a third off. After today it is back to the normal price. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2026-12-25",
-    "date": "2026-12-25",
-    "time": "09:00",
-    "video": "videos/rx-x1225.mp4",
-    "caption": "Merry Christmas from Rosmerta. Enjoy the day, and see you in the new year. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2026-12-26",
-    "date": "2026-12-26",
-    "time": "09:00",
-    "video": "videos/rx-x1226.mp4",
-    "caption": "A quick job for a quiet day: check your Christmas opening hours on your Google profile and your website, and say when you are back. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2026-12-27",
-    "date": "2026-12-27",
-    "time": "09:00",
-    "video": "videos/rx-x1227.mp4",
-    "caption": "Send yourself a message through your own website and tap your own call button. A broken form can lose work without you knowing. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2026-12-28",
-    "date": "2026-12-28",
-    "time": "09:00",
-    "video": "videos/rx-x1228.mp4",
-    "caption": "New year tip: your website is your shop window. Clear prices, a big Call button, and the towns you cover. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2026-12-29",
-    "date": "2026-12-29",
-    "time": "09:00",
-    "video": "videos/rx-x1229.mp4",
-    "caption": "Tell people which towns you cover. A simple list helps customers and helps Google show you to people nearby. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2026-12-30",
-    "date": "2026-12-30",
-    "time": "09:00",
-    "video": "videos/rx-x1230.mp4",
-    "caption": "Thinking about Google Ads? Start with one service and one town, and track what each enquiry costs before you spend more. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2026-12-31",
-    "date": "2026-12-31",
-    "time": "09:00",
-    "video": "videos/rx-x1231.mp4",
-    "caption": "We are taking on new clients in Kent in January: websites, Google profiles and ads, fixed prices, plain English. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2027-01-01",
-    "date": "2027-01-01",
-    "time": "09:00",
-    "video": "videos/rx-x0101.mp4",
-    "caption": "Happy New Year. One small job for January: make your prices easy to find and your phone number easy to tap. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2027-01-02",
-    "date": "2027-01-02",
-    "time": "09:00",
-    "video": "videos/rx-x0102.mp4",
-    "caption": "The top of your website should say what you do, where you work, and how to get in touch. In that order, in plain words. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2027-01-03",
-    "date": "2027-01-03",
-    "time": "09:00",
-    "video": "videos/rx-x0103.mp4",
-    "caption": "Show a friend your home page for five seconds, then ask what you do and where. Their answer tells you what to fix. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2027-01-04",
-    "date": "2027-01-04",
-    "time": "09:00",
-    "video": "videos/rx-x0104.mp4",
-    "caption": "We are back and taking on clients. Free check of your website: message us the address and we will tell you three quick things to fix. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2027-01-05",
-    "date": "2027-01-05",
-    "time": "09:00",
-    "video": "videos/rx-x0105.mp4",
-    "caption": "Add a few recent photos to your Google profile: your work, your van, your team. Ask before showing a customer's home. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2027-01-06",
-    "date": "2027-01-06",
-    "time": "09:00",
-    "video": "videos/rx-x0106.mp4",
-    "caption": "Reply to every review, good or bad. Keep it short and calm, and never share a customer's private details. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2027-01-07",
-    "date": "2027-01-07",
-    "time": "09:00",
-    "video": "videos/rx-x0107.mp4",
-    "caption": "You do not need a full price list. A 'from' price and a line on what is included can save you wasted calls. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2027-01-08",
-    "date": "2027-01-08",
-    "time": "09:00",
-    "video": "videos/rx-x0108.mp4",
-    "caption": "Put your number at the top of your website and make it tap to call. Nobody should have to copy it out. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2027-01-09",
-    "date": "2027-01-09",
-    "time": "09:00",
-    "video": "videos/rx-x0109.mp4",
-    "caption": "Put the answers to your most common phone questions on your website: the towns you cover, when you are next free, and whether quotes are free. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2027-01-10",
-    "date": "2027-01-10",
-    "time": "09:00",
-    "video": "videos/rx-x0110.mp4",
-    "caption": "Paying for Google Ads? Ask which searches brought calls and what each enquiry cost. If nobody can tell you, look closer. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2027-01-11",
-    "date": "2027-01-11",
-    "time": "09:00",
-    "video": "videos/rx-x0111.mp4",
-    "caption": "Check who owns your web address and who holds the logins. It should be you. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "2027-01-12",
-    "date": "2027-01-12",
-    "time": "09:00",
-    "video": "videos/rx-x0112.mp4",
-    "caption": "Not sure what to fix first? Send us your website address and we reply with three quick things, free, with no obligation. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "offer-8jan",
-    "date": "2026-12-23",
-    "time": "20:00",
-    "image": "images/offer-8jan.jpg",
-    "caption": "Our Christmas offer is extended: a third off a new website if you confirm by Friday 8 January 2027. One page £400 (was £600), five pages £733 (was £1,100). Monthly prices stay the same. rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  },
-  {
-    "id": "offer-8jan-reel",
-    "date": "2026-12-24",
-    "time": "15:30",
-    "video": "videos/rx-offer-8jan.mp4",
-    "caption": "Our Christmas offer is extended. A third off a new website if you confirm by Friday 8 January: one page £400, five pages £733. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
-  }
+ {
+  "id": "2026-12-13",
+  "date": "2026-12-13",
+  "time": "10:00",
+  "video": "videos/rx-x1211.mp4",
+  "caption": "Free check: send us your website address and we will tell you three quick things to fix, in plain English. No obligation. Message us. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2026-12-14",
+  "date": "2026-12-14",
+  "time": "10:00",
+  "video": "videos/rx-x1214.mp4",
+  "caption": "Before the Christmas rush, put your last order dates and your emergency call-out price on your website. Customers want to know before they ring. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2026-12-15",
+  "date": "2026-12-15",
+  "time": "10:00",
+  "video": "videos/rx-x1215.mp4",
+  "caption": "One page £600, now £400. Five pages £1,100, now £733. Confirm by 23 December. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2026-12-16",
+  "date": "2026-12-16",
+  "time": "09:00",
+  "video": "videos/rx-x1216.mp4",
+  "caption": "How we work: you tell us what you do, we send a fixed price in writing, you approve, we build it, and you own the site. No long contracts. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2026-12-17",
+  "date": "2026-12-17",
+  "time": "09:00",
+  "video": "videos/rx-x1217.mp4",
+  "caption": "Search your own trade and town on your phone. Can you find your site, your number and your prices in ten seconds? If not, your customers cannot either. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2026-12-18",
+  "date": "2026-12-18",
+  "time": "09:00",
+  "video": "videos/rx-x1218.mp4",
+  "caption": "Five days left on our Christmas offer: a third off a new website if you confirm by 23 December. Message us to get a fixed price. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2026-12-19",
+  "date": "2026-12-19",
+  "time": "09:00",
+  "video": "videos/rx-x1219.mp4",
+  "caption": "Weekend tip: your own job photos beat stock pictures. Add the town, so people nearby know you work there. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2026-12-20",
+  "date": "2026-12-20",
+  "time": "09:00",
+  "video": "videos/rx-x1220.mp4",
+  "caption": "Thinking about a new website? Send us what you do and we reply with a fixed price in writing. A third off if you confirm by Wednesday 23 December. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2026-12-21",
+  "date": "2026-12-21",
+  "time": "09:00",
+  "video": "videos/rx-x1221.mp4",
+  "caption": "Ask every happy customer for a Google review right after the job, with a link they can tap. Never buy reviews and never write your own. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2026-12-22",
+  "date": "2026-12-22",
+  "time": "09:00",
+  "video": "videos/rx-x1222.mp4",
+  "caption": "Two days left: a third off a new website until Wednesday 23 December. One page £400, five pages £733. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2026-12-23",
+  "date": "2026-12-23",
+  "time": "09:00",
+  "video": "videos/rx-x1223.mp4",
+  "caption": "Last day of our Christmas offer. Confirm today and your website is a third off. After today it is back to the normal price. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2026-12-25",
+  "date": "2026-12-25",
+  "time": "09:00",
+  "video": "videos/rx-x1225.mp4",
+  "caption": "Merry Christmas from Rosmerta. Enjoy the day, and see you in the new year. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2026-12-26",
+  "date": "2026-12-26",
+  "time": "09:00",
+  "video": "videos/rx-x1226.mp4",
+  "caption": "A quick job for a quiet day: check your Christmas opening hours on your Google profile and your website, and say when you are back. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2026-12-27",
+  "date": "2026-12-27",
+  "time": "09:00",
+  "video": "videos/rx-x1227.mp4",
+  "caption": "Send yourself a message through your own website and tap your own call button. A broken form can lose work without you knowing. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2026-12-28",
+  "date": "2026-12-28",
+  "time": "09:00",
+  "video": "videos/rx-x1228.mp4",
+  "caption": "New year tip: your website is your shop window. Clear prices, a big Call button, and the towns you cover. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2026-12-29",
+  "date": "2026-12-29",
+  "time": "09:00",
+  "video": "videos/rx-x1229.mp4",
+  "caption": "Tell people which towns you cover. A simple list helps customers and helps Google show you to people nearby. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2026-12-30",
+  "date": "2026-12-30",
+  "time": "09:00",
+  "video": "videos/rx-x1230.mp4",
+  "caption": "Thinking about Google Ads? Start with one service and one town, and track what each enquiry costs before you spend more. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2026-12-31",
+  "date": "2026-12-31",
+  "time": "09:00",
+  "video": "videos/rx-x1231.mp4",
+  "caption": "We are taking on new clients in Kent in January: websites, Google profiles and ads, fixed prices, plain English. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-01",
+  "date": "2027-01-01",
+  "time": "09:00",
+  "video": "videos/rx-x0101.mp4",
+  "caption": "Happy New Year. One small job for January: make your prices easy to find and your phone number easy to tap. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-02",
+  "date": "2027-01-02",
+  "time": "09:00",
+  "video": "videos/rx-x0102.mp4",
+  "caption": "The top of your website should say what you do, where you work, and how to get in touch. In that order, in plain words. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-03",
+  "date": "2027-01-03",
+  "time": "09:00",
+  "video": "videos/rx-x0103.mp4",
+  "caption": "Show a friend your home page for five seconds, then ask what you do and where. Their answer tells you what to fix. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-04",
+  "date": "2027-01-04",
+  "time": "09:00",
+  "video": "videos/rx-x0104.mp4",
+  "caption": "We are back and taking on clients. Free check of your website: message us the address and we will tell you three quick things to fix. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-05",
+  "date": "2027-01-05",
+  "time": "09:00",
+  "video": "videos/rx-x0105.mp4",
+  "caption": "Add a few recent photos to your Google profile: your work, your van, your team. Ask before showing a customer's home. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-06",
+  "date": "2027-01-06",
+  "time": "09:00",
+  "video": "videos/rx-x0106.mp4",
+  "caption": "Reply to every review, good or bad. Keep it short and calm, and never share a customer's private details. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-07",
+  "date": "2027-01-07",
+  "time": "09:00",
+  "video": "videos/rx-x0107.mp4",
+  "caption": "You do not need a full price list. A 'from' price and a line on what is included can save you wasted calls. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-08",
+  "date": "2027-01-08",
+  "time": "09:00",
+  "video": "videos/rx-x0108.mp4",
+  "caption": "Put your number at the top of your website and make it tap to call. Nobody should have to copy it out. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-09",
+  "date": "2027-01-09",
+  "time": "09:00",
+  "video": "videos/rx-x0109.mp4",
+  "caption": "Put the answers to your most common phone questions on your website: the towns you cover, when you are next free, and whether quotes are free. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-10",
+  "date": "2027-01-10",
+  "time": "09:00",
+  "video": "videos/rx-x0110.mp4",
+  "caption": "Paying for Google Ads? Ask which searches brought calls and what each enquiry cost. If nobody can tell you, look closer. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-11",
+  "date": "2027-01-11",
+  "time": "09:00",
+  "video": "videos/rx-x0111.mp4",
+  "caption": "Check who owns your web address and who holds the logins. It should be you. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-12",
+  "date": "2027-01-12",
+  "time": "09:00",
+  "video": "videos/rx-x0112.mp4",
+  "caption": "Not sure what to fix first? Send us your website address and we reply with three quick things, free, with no obligation. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "offer-8jan",
+  "date": "2026-12-23",
+  "time": "20:00",
+  "image": "images/offer-8jan.jpg",
+  "caption": "Our Christmas offer is extended: a third off a new website if you confirm by Friday 8 January 2027. One page £400 (was £600), five pages £733 (was £1,100). Monthly prices stay the same. rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "offer-8jan-reel",
+  "date": "2026-12-24",
+  "time": "15:30",
+  "video": "videos/rx-offer-8jan.mp4",
+  "caption": "Our Christmas offer is extended. A third off a new website if you confirm by Friday 8 January: one page £400, five pages £733. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-13",
+  "date": "2027-01-13",
+  "time": "09:00",
+  "video": "videos/rx-x0113.mp4",
+  "caption": "Put your phone number at the top of every page. Make it big enough to read. Let people tap it to call. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-14",
+  "date": "2027-01-14",
+  "time": "09:00",
+  "video": "videos/rx-x0114.mp4",
+  "caption": "Check the hours on your Google profile. Include weekends and bank holidays. Wrong hours lose calls. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-15",
+  "date": "2027-01-15",
+  "time": "09:00",
+  "video": "videos/rx-x0115.mp4",
+  "caption": "Open your website on your phone. Use only your thumb. Can you reach the call button easily? More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-16",
+  "date": "2027-01-16",
+  "time": "09:00",
+  "video": "videos/rx-x0116.mp4",
+  "caption": "Some searches will never buy from you. Words like jobs, courses or free. Block them, and stop paying for those clicks. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-17",
+  "date": "2027-01-17",
+  "time": "09:00",
+  "video": "videos/rx-x0117.mp4",
+  "caption": "This weekend, take three photos. Your van or shop, and you at work. Then one finished job. Put them online. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-18",
+  "date": "2027-01-18",
+  "time": "09:00",
+  "video": "videos/rx-x0118.mp4",
+  "caption": "Write your website the way you talk. Use short sentences and no jargon. Say what you fix, and where. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-19",
+  "date": "2027-01-19",
+  "time": "09:00",
+  "video": "videos/rx-x0119.mp4",
+  "caption": "People like to know who is coming. Show a photo of you, and your name. Say how long you have been trading. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-20",
+  "date": "2027-01-20",
+  "time": "09:00",
+  "video": "videos/rx-x0120.mp4",
+  "caption": "Give each main service its own page. Customers find the job they need. Google can understand it better too. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-21",
+  "date": "2027-01-21",
+  "time": "09:00",
+  "video": "videos/rx-x0121.mp4",
+  "caption": "Add your services to your Google profile. Use the names customers would use. Keep the list up to date. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-22",
+  "date": "2027-01-22",
+  "time": "09:00",
+  "video": "videos/rx-x0122.mp4",
+  "caption": "Reply to new enquiries the same day. Even a short note saying when you will call. Quick replies win work. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-23",
+  "date": "2027-01-23",
+  "time": "09:00",
+  "video": "videos/rx-x0123.mp4",
+  "caption": "Show your adverts only where you work. There is no need to pay for the whole country. That means less wasted money. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-24",
+  "date": "2027-01-24",
+  "time": "09:00",
+  "video": "videos/rx-x0124.mp4",
+  "caption": "Look at your website address. You want the padlock, not a warning. If you are not sure, ask us. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-25",
+  "date": "2027-01-25",
+  "time": "09:00",
+  "video": "videos/rx-x0125.mp4",
+  "caption": "Keep your contact form short. Name, number, and what they need. Long forms put people off. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-26",
+  "date": "2027-01-26",
+  "time": "09:00",
+  "video": "videos/rx-x0126.mp4",
+  "caption": "Got a bad review? Do not argue. Reply politely and stick to the facts. Offer to sort it out by phone. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-27",
+  "date": "2027-01-27",
+  "time": "09:00",
+  "video": "videos/rx-x0127.mp4",
+  "caption": "Add a short update to your Google profile now and then. A finished job or a seasonal note. It shows you are open for business. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-28",
+  "date": "2027-01-28",
+  "time": "09:00",
+  "video": "videos/rx-x0128.mp4",
+  "caption": "Send us your website address. We will reply with three quick fixes. It is free, with no obligation. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-29",
+  "date": "2027-01-29",
+  "time": "09:00",
+  "video": "videos/rx-x0129.mp4",
+  "caption": "Read your website out loud. Or ask a friend to check it. Small mistakes can cost you trust. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-30",
+  "date": "2027-01-30",
+  "time": "09:00",
+  "video": "videos/rx-x0130.mp4",
+  "caption": "Search your own business name. Check the address and phone number shown. Fix any old listings you find. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-01-31",
+  "date": "2027-01-31",
+  "time": "09:00",
+  "video": "videos/rx-x0131.mp4",
+  "caption": "Start with your customer's problem. Then show how you solve it. Then tell them how to reach you. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-02-01",
+  "date": "2027-02-01",
+  "time": "09:00",
+  "video": "videos/rx-x0201.mp4",
+  "caption": "Send each advert to a matching page. If the advert says boiler repair, so should the page. Then add a call button. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-02-02",
+  "date": "2027-02-02",
+  "time": "09:00",
+  "video": "videos/rx-x0202.mp4",
+  "caption": "Ask your next customer how they found you. Write the answer down. Then do more of what works. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-02-03",
+  "date": "2027-02-03",
+  "time": "09:00",
+  "video": "videos/rx-x0203.mp4",
+  "caption": "Large photos can make your website slow. Make them smaller before you upload. Then test it on mobile data. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-02-04",
+  "date": "2027-02-04",
+  "time": "09:00",
+  "video": "videos/rx-x0204.mp4",
+  "caption": "Keep your own logins safe. Your domain, your website and your Google profile. They belong to your business. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-02-05",
+  "date": "2027-02-05",
+  "time": "09:00",
+  "video": "videos/rx-x0205.mp4",
+  "caption": "Show your insurance and trade memberships. Only list the ones you really hold. Customers may check. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-02-06",
+  "date": "2027-02-06",
+  "time": "09:00",
+  "video": "videos/rx-x0206.mp4",
+  "caption": "Spring jobs are not far away. Update your services now. Be ready before the rush. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-02-07",
+  "date": "2027-02-07",
+  "time": "09:00",
+  "video": "videos/rx-x0207.mp4",
+  "caption": "If you travel to customers, set your service area. List only places you really go. The right people can find you. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-02-08",
+  "date": "2027-02-08",
+  "time": "09:00",
+  "video": "videos/rx-x0208.mp4",
+  "caption": "Tell people when they will hear back. Say whether you work weekends. Then keep your word. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-02-09",
+  "date": "2027-02-09",
+  "time": "09:00",
+  "video": "videos/rx-x0209.mp4",
+  "caption": "Missed a call? Send a quick text. Say sorry, and when you will ring back. You may save the job. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-02-10",
+  "date": "2027-02-10",
+  "time": "09:00",
+  "video": "videos/rx-x0210.mp4",
+  "caption": "Look at your adverts every week. See what people searched and what got calls. Stop what wastes money. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-02-11",
+  "date": "2027-02-11",
+  "time": "09:00",
+  "video": "videos/rx-x0211.mp4",
+  "caption": "People often doubt claims like number one. Show proof instead. Real photos and honest reviews. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-02-12",
+  "date": "2027-02-12",
+  "time": "09:00",
+  "video": "videos/rx-x0212.mp4",
+  "caption": "Send a test through your own contact form. Did it arrive? Check your spam folder too. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-02-13",
+  "date": "2027-02-13",
+  "time": "09:00",
+  "video": "videos/rx-x0213.mp4",
+  "caption": "Have a shop? Show a map and where to park. Working on the road? List your towns. Make it easy to find you. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-02-14",
+  "date": "2027-02-14",
+  "time": "09:00",
+  "video": "videos/rx-x0214.mp4",
+  "caption": "Put good reviews on your website. Ask the customer first. Place them near the call button. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-02-15",
+  "date": "2027-02-15",
+  "time": "09:00",
+  "video": "videos/rx-x0215.mp4",
+  "caption": "If you guarantee your work, say so. Say what it covers and for how long. Use plain words. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-02-16",
+  "date": "2027-02-16",
+  "time": "09:00",
+  "video": "videos/rx-x0216.mp4",
+  "caption": "Check your website for old news. Old offers, old services, old dates. Take them down. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-02-17",
+  "date": "2027-02-17",
+  "time": "09:00",
+  "video": "videos/rx-x0217.mp4",
+  "caption": "People can ask questions about your business online. Check and reply clearly. Other customers read the answers. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-02-18",
+  "date": "2027-02-18",
+  "time": "09:00",
+  "video": "videos/rx-x0218.mp4",
+  "caption": "Tell customers what happens after they call. The visit, the price, then the work. No surprises. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-02-19",
+  "date": "2027-02-19",
+  "time": "09:00",
+  "video": "videos/rx-x0219.mp4",
+  "caption": "Clicks are not jobs. Count the calls and forms you get. Judge your adverts by those. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-02-20",
+  "date": "2027-02-20",
+  "time": "09:00",
+  "video": "videos/rx-x0220.mp4",
+  "caption": "Before you sign for a website, read the contract. Know how you can leave. Make sure you keep your domain. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-02-21",
+  "date": "2027-02-21",
+  "time": "09:00",
+  "video": "videos/rx-x0221.mp4",
+  "caption": "Lighter days make better photos. Photograph your new jobs. Replace the old pictures. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-02-22",
+  "date": "2027-02-22",
+  "time": "09:00",
+  "video": "videos/rx-x0222.mp4",
+  "caption": "Give visitors one clear thing to do. Call you, or ask for a price. Too many choices slow people down. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-02-23",
+  "date": "2027-02-23",
+  "time": "09:00",
+  "video": "videos/rx-x0223.mp4",
+  "caption": "Show your website to a friend for five seconds. Can they say what you do? And where you work? More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-02-24",
+  "date": "2027-02-24",
+  "time": "09:00",
+  "video": "videos/rx-x0224.mp4",
+  "caption": "Keep a list of everyone who asks for a price. Note what they need. Then follow up. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-02-25",
+  "date": "2027-02-25",
+  "time": "09:00",
+  "video": "videos/rx-x0225.mp4",
+  "caption": "Your regular customers know you best. Thank them. Then ask for a few honest words. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-02-26",
+  "date": "2027-02-26",
+  "time": "09:00",
+  "video": "videos/rx-x0226.mp4",
+  "caption": "Spend ten minutes on your website each month. Check prices, hours and photos. Small updates keep it useful. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-02-27",
+  "date": "2027-02-27",
+  "time": "09:00",
+  "video": "videos/rx-x0227.mp4",
+  "caption": "Tell us what you need. We send you a fixed price in writing. Then you decide, with no pressure. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ },
+ {
+  "id": "2027-02-28",
+  "date": "2027-02-28",
+  "time": "09:00",
+  "video": "videos/rx-x0228.mp4",
+  "caption": "March is nearly here. Check your website and your Google profile. Stuck? Send us a message. More at rosmertastudio.co.uk #smallbusiness #localbusiness #tunbridgewells"
+ }
 ]

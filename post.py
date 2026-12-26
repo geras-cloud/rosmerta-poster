@@ -21,6 +21,7 @@ UK = ZoneInfo("Europe/London")
 HERE = os.path.dirname(os.path.abspath(__file__))
 with open(os.path.join(HERE, "page_id.txt")) as _f:      # written by make_token.py
     PAGE_ID = _f.read().strip()
+IG_ON = False                     # off since 26 Dec 2026: Instagram disabled @rosmertastudio
 IG_FROM = "2026-12-17"            # earlier reels were put on Instagram by hand
 STORY_FROM = "2026-12-13"         # each reel is also shared as a Story
 MAX_LATE = timedelta(hours=14)      # later than this (about midnight UK for a 10:00 post) we do not post, we flag it instead
@@ -134,7 +135,7 @@ def main():
             continue
         print(f"{item['id']} ({item['date']} {item['time']} UK){' [dry run]' if dry else ''}")
         jobs = [("fb", lambda it: post_facebook(it, dry))]
-        if dry or item["date"] >= IG_FROM:
+        if IG_ON and (dry or item["date"] >= IG_FROM):
             jobs += [("ig", lambda it: post_instagram(it, dry))]
         if not dry and item.get("video") and item["date"] >= STORY_FROM and now - due <= MAX_LATE:
             jobs += [("fb_story", story_facebook)]   # Stories only on the day, never for old posts
